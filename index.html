@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ordinacija dentalne medicine Ribić d.o.o.</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat', sans-serif;
+    background:#f8f9fb;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    font-family:'Playfair Display', serif;
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#bfa37a;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.btn:hover{
+    background:#a58a64;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    font-family:'Playfair Display', serif;
+    font-size:2rem;
+    margin-bottom:40px;
+    text-align:center;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    font-weight:500;
+}
+
+.about{
+    background:#fff;
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.contact{
+    background:#bfa37a;
+    color:white;
+    text-align:center;
+    border-radius:20px;
+}
+
+.contact p{
+    font-size:1.1rem;
+    margin:10px 0;
+}
+
+footer{
+    background:#222;
+    color:#bbb;
+    text-align:center;
+    padding:20px;
+    font-size:0.9rem;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Ordinacija dentalne medicine Ribić d.o.o.</h1>
+        <p>Vrhunska dentalna skrb uz individualan pristup i modernu tehnologiju</p>
+        <a href="#kontakt" class="btn">Naručite se danas</a>
+    </div>
+</header>
+
+<section class="about">
+    <h2>O nama</h2>
+    <p>
+        U Ordinaciji dentalne medicine Ribić d.o.o. pružamo profesionalnu i kvalitetnu
+        dentalnu uslugu u ugodnom i modernom okruženju. Naš cilj je osigurati zdrav,
+        funkcionalan i estetski savršen osmijeh svakom pacijentu.
+    </p>
+</section>
+
+<section>
+    <h2>Naše usluge</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Estetska stomatologija</h3>
+            <p>Izbjeljivanje zubi, ljuskice i potpuna transformacija osmijeha.</p>
+        </div>
+        <div class="card">
+            <h3>Implantologija</h3>
+            <p>Trajno i sigurno rješenje za nadoknadu izgubljenih zubi.</p>
+        </div>
+        <div class="card">
+            <h3>Ortodoncija</h3>
+            <p>Ispravljanje nepravilnosti zubi modernim ortodontskim rješenjima.</p>
+        </div>
+        <div class="card">
+            <h3>Preventivna skrb</h3>
+            <p>Redovni pregledi i profesionalno čišćenje za dugoročno zdravlje.</p>
+        </div>
+    </div>
+</section>
+
+<section id="kontakt" class="contact">
+    <h2>Kontakt</h2>
+    <p><strong>Adresa:</strong> Đorđićeva 8a</p>
+    <p><strong>Telefon:</strong> 091 487 3589 | 01 487 3589</p>
+    <p>Radujemo se Vašem dolasku i povjerenju.</p>
+</section>
+
+<footer>
+    © 2026 Ordinacija dentalne medicine Ribić d.o.o. | Sva prava pridržana
+</footer>
+
+</body>
+</html>
+
+
